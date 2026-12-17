@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node / build output
+node_modules/
+dist/
+.vercel/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# NOTE: models/*.joblib is intentionally committed. Vercel needs the trained model
+# files in the repository because it cannot run the training step.
+
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+dist/
